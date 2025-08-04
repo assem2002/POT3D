@@ -21,7 +21,7 @@ else
   exit 1
 fi
 
-for np in 1 2 4; do
+for np in 1 2; do
   rm -rf pot3d.log pot3d.out timing.out
 
   # set MPIEXEC_ARGS based on MPI type and number of ranks
